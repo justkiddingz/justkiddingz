@@ -3,7 +3,7 @@
 <text x="25" y="34" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">GitHub Statistics</text>
 <circle cx="32" cy="78" r="5" fill="#7aa2f7"/>
 <text x="46" y="83" fill="#565f89" font-family="Segoe UI,Arial,sans-serif" font-size="12">Public repositories</text>
-<text x="46" y="108" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">7</text>
+<text x="46" y="108" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">8</text>
 <circle cx="267" cy="78" r="5" fill="#e0af68"/>
 <text x="281" y="83" fill="#565f89" font-family="Segoe UI,Arial,sans-serif" font-size="12">Total stars</text>
 <text x="281" y="108" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">0</text>
